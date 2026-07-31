@@ -1,5 +1,4 @@
 # send_jwt.py
-
 import os
 import time
 import jwt
